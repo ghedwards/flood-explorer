@@ -68,7 +68,7 @@ jobs:
           valid=$(python3 -c "import json;d=json.load(open('r.json'));print(len(d.get('level',{})),'levels')" 2>&1)
           echo "::notice title=Readings transfer::HTTP/bytes on the wire $code, encoding ${enc:-none}, $valid, cache-control '$cc', revalidation with ETag: $again"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7
         with:
           node-version: 24
           cache: npm
