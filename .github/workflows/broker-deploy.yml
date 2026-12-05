@@ -60,7 +60,7 @@ jobs:
           role="$AWS_DEPLOY_ROLE_ARN"
           echo "role: $role (account $(cut -d: -f5 <<< "$role")), region $AWS_REGION"
           echo "::notice title=Sign-in details::iss=$(jq -r .iss <<< "$claims" 2>/dev/null) aud=$(jq -r .aud <<< "$claims" 2>/dev/null) sub=$(jq -r .sub <<< "$claims" 2>/dev/null) role=$role"
-      - uses: aws-actions/configure-aws-credentials@e1253824e5c10ff9df46874f81ed3ec929e19cfd # v6
+      - uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6
         if: steps.aws.outputs.deploy == '1'
         with:
           role-to-assume: ${{ vars.AWS_DEPLOY_ROLE_ARN }}
