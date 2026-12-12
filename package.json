@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@fontsource-variable/archivo": "5.3.0",
-    "@fontsource/ibm-plex-mono": "5.3.0",
+    "@fontsource/ibm-plex-mono": "5.3.2",
     "esri-leaflet": "3.0.19",
     "geotiff": "3.0.5",
     "leaflet": "1.9.4",
